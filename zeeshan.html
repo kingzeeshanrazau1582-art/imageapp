@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Zeeshan AI Image Maker</title>
+
+<style>
+body{
+background:#111;
+color:white;
+text-align:center;
+font-family:Arial;
+padding:40px;
+}
+
+input{
+width:70%;
+padding:12px;
+font-size:18px;
+border-radius:10px;
+}
+
+button{
+padding:12px 20px;
+font-size:18px;
+background:green;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+img{
+margin-top:20px;
+max-width:90%;
+border-radius:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>🎨 Zeeshan AI Image Maker</h1>
+
+<input
+id="prompt"
+placeholder="Image likho... e.g. Beautiful mosque at sunset">
+
+<br><br>
+
+<button onclick="makeImage()">
+Generate
+</button>
+
+<br>
+
+<img id="result">
+
+<script>
+
+function makeImage(){
+
+let text =
+document.getElementById("prompt").value;
+
+let img =
+document.getElementById("result");
+
+img.src =
+"https://image.pollinations.ai/prompt/"
++ encodeURIComponent(text);
+
+}
+
+</script>
+
+</body>
+
+</html>
